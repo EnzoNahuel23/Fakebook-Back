@@ -71,4 +71,4 @@ MONGO_URI=mongodb://root:example@localhost:27017/redantisocial
 
 ## Repositorio del Frontend
 
-[Fakebook - Interfaz de Usuario](https://github.com/tu-usuario/antiSocialNetInterfazDeUsuario)
+[Fakebook - Interfaz de Usuario](https://github.com/EnzoNahuel23/Fakebook-Front)
